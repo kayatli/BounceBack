@@ -2,7 +2,7 @@
 
 **English** · [User guide](GUIDE.md) · [Help translate BounceBack](CONTRIBUTING.md#translate-bounceback)
 
-BounceBack lets you switch screen readers quickly on Android. When you choose a different screen reader in automatic mode, BounceBack turns off your current screen reader and turns on the one you chose.
+BounceBack is an open-source Android app that allows users to switch screen readers quickly and easily. When a different screen reader is selected in automatic mode, BounceBack turns off the current screen reader and activates the new one immediately. This is particularly useful when one screen reader works better than another in a specific app. BounceBack can also help users recover from a loss of speech through its built-in self-voicing and speech recovery features.
 
 ## Features
 
@@ -11,12 +11,6 @@ BounceBack lets you switch screen readers quickly on Android. When you choose a 
 - **Automatic unmuting.** When BounceBack opens, it can restore muted media volume to 65%. It also checks separate accessibility volume when an enabled service requests it.
 - **Self-voicing.** When touch exploration is off, BounceBack can read its menus aloud using Android text-to-speech.
 - **Speech recovery.** If a screen reader fails to start, BounceBack tries to restart your previous screen reader.
-
-## When BounceBack can help
-
-- One screen reader handles a particular app better. Use a launch shortcut to switch before opening that app.
-- Your screen reader stops speaking. If touch exploration is off, BounceBack can read the list aloud so you can choose another screen reader.
-- Your phone’s media volume is at zero. Opening BounceBack can restore sound without a trip through Android settings.
 
 ## Quick start
 
