@@ -2,12 +2,12 @@
 
 ## 1.0.0
 
-BounceBack lets you switch quickly between screen readers on Android 11 and later. In automatic mode, choosing a different screen reader turns off the current one and starts the one you chose. This first release is available in English. See the [user guide](GUIDE.md) for installation and setup.
+BounceBack lets you switch screen readers quickly on Android 11 and later. In automatic mode, choosing a different screen reader turns off the current one and starts the one you chose. This first release is available in English. See the [user guide](GUIDE.md) for installation and setup.
 
 ### Screen reader switching
 
 - Choose a screen reader by its Android service name. A checkmark and the word **Active** identify the current screen reader.
-- In manual mode, BounceBack opens Android Accessibility settings. When self-voicing is active, it explains how to find the selected screen reader before leaving the app. In automatic mode, choosing a different screen reader starts the switch immediately.
+- In automatic mode, choosing a different screen reader starts the switch immediately. If automatic switching is unavailable, use manual mode. BounceBack opens Android Accessibility settings. When self-voicing is active, it explains how to find the selected screen reader before leaving the app.
 - Choosing the active screen reader announces its status and keeps focus on the button.
 - If a switch fails, BounceBack tries to restore the previous screen reader. When none was active, it can try the last connected screen reader it remembers.
 - After a successful recovery, the message names the failed screen reader first and clears automatically. BounceBack tries to keep focus on the button you chose.

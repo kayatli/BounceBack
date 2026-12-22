@@ -2,7 +2,7 @@
 
 **English** · [About BounceBack](README.md) · [Help translate BounceBack](CONTRIBUTING.md#translate-bounceback)
 
-BounceBack lets you switch quickly between screen readers on Android 11 and later. When you choose a different screen reader in automatic mode, BounceBack turns off your current screen reader and turns on the one you chose.
+BounceBack lets you switch screen readers quickly on Android 11 and later. When you choose a different screen reader in automatic mode, BounceBack turns off your current screen reader and turns on the one you chose.
 
 - **Rapid switching.** Use a shortcut to open BounceBack and switch directly from the list in automatic mode.
 - **Easy to use.** Choose a screen reader from a simple list and adjust a few settings to suit your preferences.
@@ -15,8 +15,8 @@ BounceBack lets you switch quickly between screen readers on Android 11 and late
 - [Compatibility](#compatibility)
 - [Install and open](#install-and-open)
 - [Switch screen readers](#switch-screen-readers)
-  - [Manual mode](#manual-mode)
   - [Automatic mode](#automatic-mode)
+  - [Manual mode](#manual-mode)
 - [Navigate with self-voicing](#navigate-with-self-voicing)
   - [Which voice does BounceBack use?](#which-voice-does-bounceback-use)
 - [Enable automatic switching](#enable-automatic-switching)
@@ -40,21 +40,17 @@ BounceBack lets you switch quickly between screen readers on Android 11 and late
 
 ## Quick start
 
-Use manual mode to try BounceBack without a computer.
+Automatic switching lets you choose a screen reader from the list and switch immediately. You need a trusted computer, a data cable and permission to change protected Android settings. Read [Privacy and permissions](PRIVACY.md) before granting access.
 
-**Recommended.** Test a shortcut that turns on a working screen reader directly. Keep it separate from the shortcut that opens BounceBack.
+**Before you start**, test a separate shortcut that turns on a working screen reader. [Volume restoration](#volume-on-opening) is on by default and may make other audio audible, including through headphones.
 
-**Important.** [Volume restoration](#volume-on-opening) is on by default. Other audio may become audible when you open BounceBack, including through headphones.
+1. [Download BounceBack for Android](https://github.com/kayatli/BounceBack/releases/download/v1.0.0/BounceBack-1.0.0-release.apk), [install it](#install-bounceback) and open it from your app list.
+2. On the welcome screen, choose a launch shortcut if you want one. Select **Next**.
+3. Follow the [computer setup instructions](#set-up-with-android-debug-bridge) to grant the permission.
+4. In BounceBack, select **Check permissions**. Look or listen for “Permission granted. Automatic switching is ready.” Select **Next**, then **Finish**.
+5. Choose a different screen reader from the list. BounceBack turns off the current screen reader and starts the one you chose.
 
-1. [Install BounceBack](#install-bounceback) and open it from your app list.
-2. Choose **Skip setup** on the welcome screen.
-3. Choose a different screen reader. If prompted, choose **Open settings**.
-4. In Android Accessibility settings, turn on the screen reader you chose.
-5. Once you hear the new screen reader speaking, turn off the previous screen reader.
-
-If you rely on BounceBack’s own voice, remember that it stops when you leave the app. Turn on a screen reader first if you need speech in Android settings.
-
-**Optional.** [Enable automatic switching](#enable-automatic-switching) to switch directly from the list.
+**If you cannot complete setup**, choose **Skip setup** to use [manual mode](#manual-mode). You can select **Set up automatic switching** from the screen reader list later.
 
 ## Compatibility
 
@@ -80,13 +76,19 @@ If you use another phone or screen reader, [tell us how it works for you](CONTRI
 
 1. Open **BounceBack** from your app list.
 2. **Optional.** Choose a [launch shortcut](#launch-shortcuts) on the welcome screen. The options depend on your phone.
-3. Choose **Skip setup** to start in manual mode without a computer. This keeps any shortcut you chose. To set up automatic switching now, choose **Next** instead.
+3. Choose **Next** and follow the instructions to [enable automatic switching](#enable-automatic-switching). On the final screen, choose **BounceBack settings** to explore your options or **Finish** to open the screen reader list.
 
-If you chose **Next**, follow [Enable automatic switching](#enable-automatic-switching). You can also continue without granting permission. On the final screen, choose **BounceBack settings** to explore your options or **Finish** to open the screen reader list.
+If you cannot set up automatic switching now, choose **Skip setup** to use [manual mode](#manual-mode). This keeps any shortcut you chose.
 
 ## Switch screen readers
 
 You can explore the list without starting a switch. Choose the screen reader marked **Active** to hear its status. Focus stays on that button.
+
+### Automatic mode
+
+Choose a different screen reader. BounceBack immediately turns off the current screen reader and starts the one you chose. Once the new screen reader connects, BounceBack closes quietly.
+
+While the switch is in progress, BounceBack pauses its own speech and ignores further button presses. Use Android **Back** to request recovery if needed. If speech does not return, see [Recovering speech](#recovering-speech).
 
 ### Manual mode
 
@@ -97,12 +99,6 @@ You can explore the list without starting a switch. Choose the screen reader mar
 5. Use **Back** to return to BounceBack.
 
 Android can restrict direct access to an individual screen reader’s settings. That is why you may need to choose the screen reader again in **Accessibility**.
-
-### Automatic mode
-
-Choose a different screen reader. BounceBack immediately turns off the current screen reader and starts the one you chose. Once the new screen reader connects, BounceBack closes quietly.
-
-While the switch is in progress, BounceBack pauses its own speech and ignores further button presses. Use Android **Back** to request recovery if needed. If speech does not return, see [Recovering speech](#recovering-speech).
 
 ## Navigate with self-voicing
 
@@ -131,7 +127,7 @@ BounceBack does not download voices or change your phone’s language or preferr
 
 **Required for automatic switching.** You need a trusted computer, a data cable and permission to change protected Android settings. Manual mode works without them.
 
-In manual mode, choose **Set up automatic switching** from the screen reader list. You can also choose **Next** on the welcome screen.
+Choose **Next** on the welcome screen. If you already skipped setup, choose **Set up automatic switching** from the screen reader list.
 
 **Important.** The permission called `WRITE_SECURE_SETTINGS` lets BounceBack change protected Android settings beyond screen reader selection. Android [reserves this permission for system use](https://developer.android.com/reference/android/Manifest.permission#WRITE_SECURE_SETTINGS). The computer setup worked on our test phone, but your phone may refuse the request. If so, use manual mode. Read [privacy and permissions](PRIVACY.md) and grant the permission only to a build you trust.
 
@@ -269,7 +265,7 @@ BounceBack retries its own speech once. If that fails, choose **Retry speech** t
 
 ### Do I need a computer?
 
-Manual mode works without a computer. You need a trusted computer for the one-time setup of automatic switching and if you later want to remove that permission.
+You need a trusted computer to set up automatic switching or remove its permission later. If you do not have access to a computer, you can use [manual mode](#manual-mode).
 
 ### Does BounceBack require root access?
 
