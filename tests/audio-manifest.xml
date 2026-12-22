@@ -1,0 +1,7 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="org.accessible.bounceback.audiotest">
+ <uses-sdk android:minSdkVersion="30" android:targetSdkVersion="36"/>
+ <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
+ <application android:label="BounceBack audio test" android:allowBackup="false">
+  <activity android:name=".AudioProbe" android:permission="android.permission.DUMP" android:exported="true" android:excludeFromRecents="true"/>
+ </application>
+</manifest>

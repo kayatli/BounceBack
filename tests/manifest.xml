@@ -1,0 +1,5 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="org.accessible.bounceback.trial">
+    <uses-sdk android:minSdkVersion="30" android:targetSdkVersion="36"/>
+    <application android:label="BounceBack switch test" android:allowBackup="false"/>
+    <instrumentation android:name="org.accessible.bounceback.Live" android:targetPackage="org.accessible.bounceback"/>
+</manifest>

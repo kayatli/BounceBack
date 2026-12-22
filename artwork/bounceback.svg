@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720" width="720" height="720" role="img" aria-labelledby="title desc">
+  <title id="title">BounceBack</title>
+  <desc id="desc">A white B on deep teal. The upper speech bubble points right and the lower one points left.</desc>
+  <rect width="720" height="720" fill="#00634f"/>
+  <path fill="#fff" fill-rule="evenodd" d="M206 120 H428
+C503 120 564 181 564 256.5
+C564 300 544 337 510 360
+C544 383 564 420 564 463.5
+C564 539 503 600 428 600
+H206 Q174 600 174 568 V152 Q174 120 206 120 Z
+M302 186 H398
+C425 186 447 202 456 226
+L501 253 Q507 256.5 501 260 L456 287
+C447 311 425 327 398 327 H302
+C268 327 240 299 240 265 V248
+C240 214 268 186 302 186 Z
+M436 534 H340
+C313 534 291 518 282 494
+L237 467 Q231 463.5 237 460 L282 433
+C291 409 313 393 340 393 H436
+C470 393 498 421 498 455 V472
+C498 506 470 534 436 534 Z"/>
+</svg>

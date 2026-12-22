@@ -1,0 +1,14 @@
+name: Check translations
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  resources:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check language files and setup prompt
+        shell: pwsh
+        run: ./tests/CheckTranslations.ps1
